@@ -241,9 +241,23 @@ npm run build
 
 ---
 
-## Core Team & Roles
-- **M1 Corporate Intelligence (ECREx)**: Parth Pandya (M1)
-- **M2 Comparison & Dashboard**: Yash Parkhi (M2)
-- **M3 Financial Terms**: Shreya Pawar (M3)
-- **M4 Virtual Portfolio**: Artham Sinha (M4)
-- **Guide**: Dr. Sarika Bobde (DCET, MIT-WPU, Pune)
+## Project Vision
+
+RegIntel Finance is an integrated AI-powered financial intelligence and learning platform designed to make complex financial information more accessible, transparent and actionable.
+
+The platform brings together corporate intelligence, market analysis, financial education and portfolio simulation into one unified ecosystem.
+
+### Core Capabilities
+
+- **Corporate Intelligence:** Extracting structured insights from regulatory filings and financial documents, supported by traceable evidence.
+- **Market Intelligence:** Company comparisons, market insights, financial dashboards and AI-assisted research.
+- **Financial Learning:** Interactive financial glossary, simplified explanations and conversational AI assistance.
+- **Portfolio Simulation:** Virtual trading, portfolio tracking, performance analytics and AI-powered learning insights.
+
+### Technology Stack
+
+Python, FastAPI, React, TypeScript, PostgreSQL, Neo4j, Redis, Docker, LLMs and Retrieval-Augmented Generation (RAG).
+
+### Project Objective
+
+To bridge the gap between complex financial data and practical decision-making through intelligent automation, explainable AI and interactive financial tools.
